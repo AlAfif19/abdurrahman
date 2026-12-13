@@ -6,12 +6,16 @@ export default function ProjectsSection({ projects }) {
     <SectionShell id="projects" eyebrow="(02) Project terpilih" title="Project IT">
       <div className="project-bento">
         {projects.map((project, index) => {
+          const href = project.link ?? project.github
+          const linkLabel = project.linkLabel ?? (href ? 'GitHub' : null)
+          const topLabel = project.label ?? linkLabel ?? 'Studi QA'
+
           const content = (
             <>
               <div className="project-card-topline">
                 <span className="project-index">{String(index + 1).padStart(2, '0')}</span>
-                <span>{project.github ? 'GitHub' : 'Studi QA'}</span>
-                {project.github ? <ExternalLink size={16} aria-hidden="true" /> : null}
+                <span>{topLabel}</span>
+                {href ? <ExternalLink size={16} aria-hidden="true" /> : null}
               </div>
               {project.image ? (
                 <div className="project-thumb">
@@ -35,15 +39,15 @@ export default function ProjectsSection({ projects }) {
             </>
           )
 
-          return project.github ? (
+          return href ? (
             <a
               className="project-card project-card-link"
               data-featured={project.featured}
-              href={project.github}
+              href={href}
               key={project.title}
               target="_blank"
               rel="noreferrer"
-              aria-label={`${project.title} di GitHub`}
+              aria-label={`${project.title} di ${linkLabel}`}
             >
               {content}
             </a>

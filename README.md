@@ -36,6 +36,10 @@ npm run test -- --run
 - `foto/`: aset sumber berupa foto, sertifikat, CV, dan dokumen pendukung.
 - `docs/screenshots/`: screenshot per section untuk dokumentasi GitHub.
 
+### Mengganti CV
+
+Tombol **Unduh CV** (hero dan footer) mengarah ke `frontend/public/assets/CV_Afif_2026.pdf` (diatur di `profile.cvHref` pada `frontend/src/data/portfolio.js`). Untuk memperbarui CV, timpa file tersebut dengan PDF terbaru memakai nama yang sama, lalu simpan salinannya di `foto/CV_Afif_2026.pdf` sebagai arsip sumber. Jika nama file diganti, ubah juga `cvHref`.
+
 Asset yang digunakan website ditempatkan di `frontend/src/assets` untuk import bundler dan `frontend/public/assets` untuk file unduhan langsung. Folder `foto/` dipakai sebagai sumber mentah sebelum asset dipilih, dioptimasi, dan dipublikasikan.
 
 ## Analisis Section Keseluruhan
@@ -70,7 +74,7 @@ Section Tech Stack mengelompokkan kemampuan menjadi kategori teknis seperti baha
 
 ### 5. Project IT
 
-Section Project IT menampilkan project unggulan seperti RAG Chatbot Desa, Segmentasi Pelanggan berbasis K-Means Plus, dan pengalaman Software Quality Assurance. Card project berisi ringkasan, tag teknologi, gambar pratinjau, dan link GitHub bila tersedia.
+Section Project IT menampilkan project unggulan dengan urutan RIS UKRI, Sikemah UKRI, Centrental (produk SaaS live di centrental.id), dan Tugas Akhir Web Clustering Customer, disusul RAG Chatbot Desa, DiagnoMed, Warung HPP, dan project lainnya. Card project berisi ringkasan, tag teknologi, gambar pratinjau, dan link ke GitHub, Git UKRI, atau situs live bila tersedia.
 
 ![Project IT](docs/screenshots/professional-projects.png)
 

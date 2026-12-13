@@ -11,12 +11,13 @@ import projectAliyaWedding from '../assets/project-aliya-wedding.png'
 import projectKuromiCare from '../assets/project-kuromi-care.png'
 import projectSikemah from '../assets/project-sikemah-dashboard.png'
 import projectRisUkri from '../assets/project-ris-ukri-dashboard.png'
+import projectCentrental from '../assets/project-centrental-dashboard.png'
 
 export const portfolio = {
   profile: {
     name: 'Al Afif Abdurrahman',
     email: 'alafifabdurrahman8@gmail.com',
-    phone: '081398180712',
+    phone: '085185912977',
     location: 'Bandung, Indonesia',
     linkedin: 'https://linkedin.com/in/al-afif19',
     github: 'https://github.com/AlAfif19',
@@ -26,7 +27,7 @@ export const portfolio = {
     { label: 'Email', href: 'mailto:alafifabdurrahman8@gmail.com' },
     { label: 'LinkedIn', href: 'https://linkedin.com/in/al-afif19' },
     { label: 'GitHub', href: 'https://github.com/AlAfif19' },
-    { label: 'WhatsApp', href: 'https://wa.me/6281398180712' },
+    { label: 'WhatsApp', href: 'https://wa.me/6285185912977' },
   ],
   modeCopy: {
     professional: {
@@ -85,13 +86,36 @@ export const portfolio = {
       },
       projects: [
         {
-          title: 'Digitalisasi Pelayanan Desa berbasis RAG',
+          title: 'RIS UKRI - Sistem Riset Penelitian',
           summary:
-            'Mengembangkan sistem chatbot pelayanan desa berbasis Retrieval-Augmented Generation untuk membantu masyarakat mendapatkan informasi layanan secara cepat, ringkas, dan relevan dengan memanfaatkan LLM.',
-          tags: ['RAG', 'LLM', 'FastAPI', 'Dashboard', 'WhatsApp'],
-          github: 'https://github.com/AlAfif19/RAGchatbot-desa.git',
-          image: ragDashboard,
-          imageAlt: 'Pratinjau dashboard RAG Chatbot Desa',
+            'Mengembangkan sistem manajemen riset dan penelitian berbasis Laravel untuk mendukung pengelolaan data penelitian dosen dan mahasiswa, termasuk fitur pengelolaan proposal, dokumentasi, dan pelaporan riset kampus.',
+          tags: ['Laravel', 'MySQL', 'Sistem Informasi Riset'],
+          link: 'https://git.ukri.web.id/20221310002/ris-ukri',
+          linkLabel: 'Git UKRI',
+          image: projectRisUkri,
+          imageAlt: 'Pratinjau dashboard analitik publikasi karya RIS UKRI',
+          featured: true,
+        },
+        {
+          title: 'Sikemah UKRI - Sistem Manajemen Kegiatan Mahasiswa',
+          summary:
+            'Mengembangkan sistem manajemen kegiatan mahasiswa berbasis Laravel untuk mendukung proses pengajuan, monitoring, dan dokumentasi kegiatan kemahasiswaan, lengkap dengan perancangan basis data dan alur kerja antar unit organisasi di lingkungan UKRI.',
+          tags: ['Laravel', 'MySQL', 'Full Stack Web Development'],
+          link: 'https://git.ukri.web.id/20221310002/sikemah-ukri',
+          linkLabel: 'Git UKRI',
+          image: projectSikemah,
+          imageAlt: 'Pratinjau dashboard admin SIKEMAH UKRI',
+          featured: true,
+        },
+        {
+          title: 'Centrental - Platform SaaS Manajemen Rental Kendaraan',
+          summary:
+            'Produk live di centrental.id (PT Nuansa Teknologi Informasi) sebagai Project Manager & AI/OCR Developer. Membangun verifikasi penyewa lepas kunci berbasis OCR (RapidOCR & Tesseract) untuk KTP, KK, dan SIM dengan pencocokan NIK serta skor risiko, penyimpanan dokumen terenkripsi per tenant, masking NIK pada audit log, serta memimpin sprint modul kalender armada anti-bentrok, kontrak sewa digital (e-signature), dan approval pembayaran four-eyes.',
+          tags: ['SaaS Multi-tenant', 'OCR', 'RapidOCR', 'Tesseract', 'Laravel 12', 'Livewire 3', 'Docker', 'Project Manager'],
+          link: 'https://centrental.id',
+          linkLabel: 'Live Site',
+          image: projectCentrental,
+          imageAlt: 'Pratinjau dashboard operasional Centrental',
           featured: true,
         },
         {
@@ -105,21 +129,13 @@ export const portfolio = {
           featured: true,
         },
         {
-          title: 'Sikemah UKRI - Sistem Manajemen Kegiatan Mahasiswa',
+          title: 'Digitalisasi Pelayanan Desa berbasis RAG',
           summary:
-            'Mengembangkan sistem manajemen kegiatan mahasiswa berbasis Laravel untuk mendukung proses pengajuan, monitoring, dan dokumentasi kegiatan kemahasiswaan, lengkap dengan perancangan basis data dan alur kerja antar unit organisasi di lingkungan UKRI.',
-          tags: ['Laravel', 'MySQL', 'Full Stack Web Development'],
-          image: projectSikemah,
-          imageAlt: 'Pratinjau dashboard admin SIKEMAH UKRI',
-          featured: true,
-        },
-        {
-          title: 'RIS UKRI - Sistem Riset Penelitian',
-          summary:
-            'Mengembangkan sistem manajemen riset dan penelitian berbasis Laravel untuk mendukung pengelolaan data penelitian dosen dan mahasiswa, termasuk fitur pengelolaan proposal, dokumentasi, dan pelaporan riset kampus.',
-          tags: ['Laravel', 'MySQL', 'Sistem Informasi Riset'],
-          image: projectRisUkri,
-          imageAlt: 'Pratinjau dashboard analitik publikasi karya RIS UKRI',
+            'Mengembangkan sistem chatbot pelayanan desa berbasis Retrieval-Augmented Generation untuk membantu masyarakat mendapatkan informasi layanan secara cepat, ringkas, dan relevan dengan memanfaatkan LLM.',
+          tags: ['RAG', 'LLM', 'FastAPI', 'Dashboard', 'WhatsApp'],
+          github: 'https://github.com/AlAfif19/RAGchatbot-desa.git',
+          image: ragDashboard,
+          imageAlt: 'Pratinjau dashboard RAG Chatbot Desa',
           featured: true,
         },
         {
@@ -161,6 +177,13 @@ export const portfolio = {
           image: projectAliyaWedding,
           imageAlt: 'Pratinjau landing page Aliya Wedding',
           featured: true,
+        },
+        {
+          title: 'Sistem Administrasi Pelayanan Kelurahan Sukahaji',
+          summary:
+            'Sistem administrasi pelayanan kelurahan (SKTM & Surat Kematian) dengan klasifikasi kualitas pelayanan menggunakan Decision Tree (CART) ke 4 kategori, dashboard analitik dengan evaluasi confusion matrix, accuracy, precision, recall, dan F1-score, serta import/export Excel dan role-based access control.',
+          tags: ['Decision Tree (CART)', 'Laravel', 'MySQL', 'Dashboard Analitik', 'RBAC'],
+          label: 'Data Science',
         },
         {
           title: 'Project Software Quality Assurance',

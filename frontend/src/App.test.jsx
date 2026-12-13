@@ -57,7 +57,26 @@ test('professional mode only shows IT content with specific GitHub repositories'
     'href',
     'https://github.com/AlAfif19/segmentasi__pelanggan.git',
   )
-  expect(screen.getAllByAltText(/pratinjau dashboard/i)).toHaveLength(6)
+  expect(screen.getByRole('link', { name: /ris ukri/i })).toHaveAttribute(
+    'href',
+    'https://git.ukri.web.id/20221310002/ris-ukri',
+  )
+  expect(screen.getByRole('link', { name: /sikemah ukri/i })).toHaveAttribute(
+    'href',
+    'https://git.ukri.web.id/20221310002/sikemah-ukri',
+  )
+  expect(screen.getByRole('link', { name: /centrental/i })).toHaveAttribute('href', 'https://centrental.id')
+  expect(screen.getAllByAltText(/pratinjau dashboard/i)).toHaveLength(7)
+
+  const projectHeadings = within(document.getElementById('projects'))
+    .getAllByRole('heading', { level: 3 })
+    .map((heading) => heading.textContent)
+  expect(projectHeadings.slice(0, 4)).toEqual([
+    'RIS UKRI - Sistem Riset Penelitian',
+    'Sikemah UKRI - Sistem Manajemen Kegiatan Mahasiswa',
+    'Centrental - Platform SaaS Manajemen Rental Kendaraan',
+    'Tugas Akhir: Web Clustering Customer',
+  ])
 })
 
 test('casual mode only shows organization and non-IT content', async () => {
